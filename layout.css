@@ -1,0 +1,28 @@
+/*************** Reset *********************/
+* {
+  margin: 10px;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/********/
+
+@media (min-width: 768px) {
+  body {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .container1 {
+    order: -1;
+  }
+
+  .container2 {
+    order: 1;
+  }
+}
